@@ -1,0 +1,41 @@
+# --- Research data (never commit) ---
+data/
+*.xlsx
+*.xls
+*.csv
+!example_input.csv
+*_predicted.xlsx
+
+# --- Secrets ---
+.env
+.hf_token
+hf_token.txt
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- Model / HF caches ---
+.cache/
+huggingface/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Gradio runtime ---
+gradio_cached_examples/
+flagged/
+
+# --- OneDrive / cloud sync conflict markers ---
+*~*.xlsx
+*.tmp
